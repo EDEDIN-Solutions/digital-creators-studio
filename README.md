@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.3/Digital-Creators-Studio-1.0.3.dmg"><b>Download for Mac</b></a> ·
-  <a href="https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.3/Digital-Creators-Studio-Setup-1.0.3.exe"><b>Download for Windows</b></a> ·
+  <a href="https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.4/Digital-Creators-Studio-1.0.4.dmg"><b>Download for Mac</b></a> ·
+  <a href="https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.4/Digital-Creators-Studio-Setup-1.0.4.exe"><b>Download for Windows</b></a> ·
   <a href="https://dcs.ededin.com">Website</a> ·
   <a href="https://dcs.ededin.com/help">Help</a>
 </p>
@@ -22,8 +22,8 @@
 
 | Your computer | File |
 | --- | --- |
-| Mac (M1 or newer) | [Digital-Creators-Studio-1.0.3.dmg](https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.3/Digital-Creators-Studio-1.0.3.dmg) |
-| Windows 10 or 11 (64-bit) | [Digital-Creators-Studio-Setup-1.0.3.exe](https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.3/Digital-Creators-Studio-Setup-1.0.3.exe) |
+| Mac (M1 or newer) | [Digital-Creators-Studio-1.0.4.dmg](https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.4/Digital-Creators-Studio-1.0.4.dmg) |
+| Windows 10 or 11 (64-bit) | [Digital-Creators-Studio-Setup-1.0.4.exe](https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.4/Digital-Creators-Studio-Setup-1.0.4.exe) |
 
 - Click the file for your computer. The download starts.
 - Each file is about 115 MB.
@@ -47,7 +47,7 @@ Good to know:
 
 ## Install on a Mac
 
-1. Download the [Mac file](https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.3/Digital-Creators-Studio-1.0.3.dmg).
+1. Download the [Mac file](https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.4/Digital-Creators-Studio-1.0.4.dmg).
 2. Open it from your **Downloads** folder.
 3. Drag the app to **Applications**.
 4. Open the app.
@@ -59,7 +59,7 @@ Your Mac may also ask if the app can open Terminal. Press **OK**. The AI works t
 
 **1. Download**
 
-- Download the [Windows file](https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.3/Digital-Creators-Studio-Setup-1.0.3.exe).
+- Download the [Windows file](https://github.com/EDEDIN-Solutions/digital-creators-studio/releases/download/v1.0.4/Digital-Creators-Studio-Setup-1.0.4.exe).
 - Your browser may say the file is not often downloaded. If so, choose **Keep**.
 
 **2. Open the file**
